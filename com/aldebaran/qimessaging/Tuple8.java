@@ -1,0 +1,16 @@
+/* 1 */ package com.aldebaran.qimessaging;public class Tuple8<T0, T1, T2, T3, T4, T5, T6, T7> extends Tuple { public T0 var0 = null; public T1 var1 = null; public T2 var2 = null; public T3 var3 = null; public T4 var4 = null; public T5 var5 = null; public T6 var6 = null; public T7 var7 = null;
+/*   */   public Tuple8() {}
+/*   */   public <T> T get(int i) throws IndexOutOfBoundsException, ClassCastException, IllegalArgumentException, IllegalAccessException {
+/* 4 */     return super.get(i);
+/*   */   }
+/*   */   public Tuple8(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7) {}
+/*   */   
+/*   */   public <T> void set(int index, T value) throws IllegalArgumentException, IllegalAccessException {
+/* 9 */     super.set(index, value);
+/*   */   } }
+
+
+/* Location:              D:\SDKs\jnaoqi-android.jar!\com\aldebaran\qimessaging\Tuple8.class
+ * Java compiler version: 5 (49.0)
+ * JD-Core Version:       1.1.3
+ */

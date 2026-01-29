@@ -1,0 +1,16 @@
+/* 1 */ package com.aldebaran.qimessaging;public class Tuple20<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19> extends Tuple { public T0 var0 = null; public T1 var1 = null; public T2 var2 = null; public T3 var3 = null; public T4 var4 = null; public T5 var5 = null; public T6 var6 = null; public T7 var7 = null; public T8 var8 = null; public T9 var9 = null; public T10 var10 = null; public T11 var11 = null; public T12 var12 = null; public T13 var13 = null; public T14 var14 = null; public T15 var15 = null; public T16 var16 = null; public T17 var17 = null; public T18 var18 = null; public T19 var19 = null;
+/*   */   public Tuple20() {}
+/*   */   public <T> T get(int i) throws IndexOutOfBoundsException, ClassCastException, IllegalArgumentException, IllegalAccessException {
+/* 4 */     return super.get(i);
+/*   */   }
+/*   */   public Tuple20(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11, T12 arg12, T13 arg13, T14 arg14, T15 arg15, T16 arg16, T17 arg17, T18 arg18, T19 arg19) {}
+/*   */   
+/*   */   public <T> void set(int index, T value) throws IllegalArgumentException, IllegalAccessException {
+/* 9 */     super.set(index, value);
+/*   */   } }
+
+
+/* Location:              D:\SDKs\jnaoqi-android.jar!\com\aldebaran\qimessaging\Tuple20.class
+ * Java compiler version: 5 (49.0)
+ * JD-Core Version:       1.1.3
+ */
